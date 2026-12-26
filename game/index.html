@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — Replayable Duel Arena for Autonomous Bots</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">⚔️</span>
+    <div>
+      <h1>BotArena</h1>
+      <p class="subtitle">Replayable duel arena for autonomous bots · sealed-bid delivery orders</p>
+    </div>
+  </div>
+  <div class="rules-chip" title="The duel's rules">30 orders · 24 capacity · cost 3/unit · lowest valid bid wins · seat A wins ties</div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="BotArena screens">
+  <button class="tab active" data-tab="arena" role="tab" aria-selected="true">🏟️ Arena</button>
+  <button class="tab" data-tab="replay" role="tab" aria-selected="false">⏪ Replay</button>
+  <button class="tab" data-tab="leaderboard" role="tab" aria-selected="false">🏆 Leaderboard</button>
+  <button class="tab" data-tab="compare" role="tab" aria-selected="false">⚖️ Version compare</button>
+  <button class="tab" data-tab="developer" role="tab" aria-selected="false">🧑‍💻 Developer</button>
+</nav>
+
+<main id="app">
+  <section id="tab-arena" class="panel active" role="tabpanel" aria-label="Arena — live duel"></section>
+  <section id="tab-replay" class="panel" role="tabpanel" aria-label="Replay a finished duel"></section>
+  <section id="tab-leaderboard" class="panel" role="tabpanel" aria-label="Leaderboard"></section>
+  <section id="tab-compare" class="panel" role="tabpanel" aria-label="Version comparison"></section>
+  <section id="tab-developer" class="panel" role="tabpanel" aria-label="Developer page"></section>
+</main>
+
+<footer class="foot">
+  BotArena runs entirely offline from its own files — no network requests, no sign-in, no wallets.
+  Same seed + same two bots = the same duel log, every time.
+</footer>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
